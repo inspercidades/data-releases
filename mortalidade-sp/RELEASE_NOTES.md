@@ -6,6 +6,6 @@ Para recriar as pastas descritas no `README.txt`, use as colunas `asset` e `sour
 
 O depósito DOI contém outros arquivos, inclusive os limites dos distritos. Consulte a versão pública do depósito para identificar quais tabelas já foram incorporadas. Este pacote contém as tabelas do envio de dezembro de 2026 e complementa o depósito enquanto a atualização é processada.
 
-**Antes da publicação:** preencher a licença e registrar a autorização institucional para distribuir estes arquivos no GitHub. Conferir novamente a lista de arquivos do DOI e publicar apenas os que ainda faltam. Acrescentar aqui o número da versão pública do Dataverse consultada e a data da consulta.
+As tabelas e a documentação desta versão estão disponíveis sob a licença [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
 
 Para citar os dados, indique os autores e o DOI do depósito após confirmar seus metadados atuais. Para reproduzir exatamente estes arquivos, inclua também a tag e o endereço desta versão no GitHub.

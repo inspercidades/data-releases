@@ -6,6 +6,10 @@
 4. Baixe os arquivos do rascunho e compare tamanhos e hashes com o manifesto. Publique a versão. Abra a página em uma sessão sem login e baixe pelo menos um arquivo para confirmar acesso público.
 5. A pessoa responsável pela publicação acompanha o DOI. Quando o CDIA publicar as tabelas, compare o conteúdo com este manifesto, atualize o índice de downloads para o DOI e preserve a tag do GitHub para reprodutibilidade.
 
+## Situação do piloto
+
+A distribuição pública no GitHub sob CC0 1.0 foi confirmada para as 30 tabelas e os dois arquivos de documentação deste manifesto. A publicação aguarda a conferência da lista de arquivos da versão pública do Dataverse. A API respondeu HTTP 503 na última tentativa.
+
 ## Recriar e conferir os arquivos
 
 Na raiz do repositório, informe o caminho da pasta `cidados` no OneDrive. Use Python 3 e R com os pacotes `arrow`, `readxl` e `cli`.
