@@ -1,0 +1,11 @@
+"table","csv","parquet","xlsx"
+"mortalidade_materna/causa_obito",9752,9752,9752
+"mortalidade_materna/faixa_etaria",384,384,384
+"mortalidade_materna/indicadores_anuais",2880,2880,2880
+"mortalidade_materna/raca_cor",546,546,546
+"recorte_2019/2019",2304,2304,2304
+"recorte_2019/geral_2019",672,672,672
+"serie_temporal_distrito/geral_time_series",6720,6720,6720
+"serie_temporal_distrito/time_series",23040,23040,23040
+"tendencia_risco_relativo/geral_time_trends",70,70,70
+"tendencia_risco_relativo/time_trends",240,240,240
