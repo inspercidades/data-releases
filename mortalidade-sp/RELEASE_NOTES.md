@@ -4,7 +4,7 @@ Esta versão reúne as dez tabelas de indicadores de mortalidade preparadas para
 
 Para recriar as pastas descritas no `README.txt`, use as colunas `asset` e `source_path` do manifesto. Por exemplo, salve `mortalidade_materna__causa_obito.csv` como `mortalidade_materna/causa_obito.csv`.
 
-O depósito DOI contém outros arquivos, inclusive os limites dos distritos. Consulte a versão pública do depósito para identificar quais tabelas já foram incorporadas. Este pacote contém as tabelas do envio de dezembro de 2026 e complementa o depósito enquanto a atualização é processada.
+O depósito DOI contém outros arquivos, inclusive os limites dos distritos. Este pacote reúne todas as tabelas do envio de dezembro de 2026 e complementa o depósito enquanto a atualização é processada. Algumas tabelas podem já constar do depósito, por isso consulte a versão pública do DOI antes de combinar arquivos das duas fontes. Na publicação desta versão, em 20 de dezembro de 2026, o Dataverse estava indisponível e o DataCite registrava a versão 5.0 do depósito.
 
 As tabelas e a documentação desta versão estão disponíveis sob a licença [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
 

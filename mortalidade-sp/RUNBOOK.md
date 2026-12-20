@@ -8,7 +8,7 @@
 
 ## Situação do piloto
 
-A distribuição pública no GitHub sob CC0 1.0 foi confirmada para as 30 tabelas e os dois arquivos de documentação deste manifesto. A publicação aguarda a conferência da lista de arquivos da versão pública do Dataverse. A API respondeu HTTP 503 na última tentativa.
+A distribuição pública no GitHub sob CC0 1.0 foi confirmada para as 30 tabelas e os dois arquivos de documentação deste manifesto. A versão `mortalidade-sp-2026-12-19` foi publicada em 20 de dezembro de 2026 com o pacote completo. O Dataverse respondeu HTTP 503 em todas as tentativas, por isso a lista de arquivos da versão 5.0 não foi conferida. O passo 5 continua pendente.
 
 ## Recriar e conferir os arquivos
 
